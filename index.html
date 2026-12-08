@@ -295,6 +295,17 @@ section{position:relative;scroll-margin-top:calc(var(--nav-h) + 8px)}
 @media (min-width:720px){.shot-grid{grid-template-columns:repeat(2,1fr);gap:20px}}
 .shot-grid .img-slot{padding:clamp(8px,1.6vw,12px);background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius)}
 .shot-grid .img-slot img{display:block;height:auto;object-fit:contain}
+.zoom-btn{display:block;position:relative;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:var(--radius)}
+.zoom-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.zoom-btn .zoom-hint{position:absolute;right:10px;bottom:10px;padding:4px 10px;font-size:11px;letter-spacing:.16em;color:var(--bg);background:rgba(58,46,37,.72);border-radius:var(--radius);pointer-events:none;transition:opacity .25s}
+@media (hover:hover){.zoom-btn .zoom-hint{opacity:0}.zoom-btn:hover .zoom-hint,.zoom-btn:focus-visible .zoom-hint{opacity:1}}
+/* 圖片放大檢視 */
+.lightbox{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:clamp(16px,4vw,48px);border:0;background:transparent;overflow:auto}
+.lightbox[open]{display:flex;align-items:center;justify-content:center}
+.lightbox::backdrop{background:rgba(41,40,36,.88)}
+.lightbox img{max-width:min(100%,1200px);max-height:calc(100dvh - 96px);width:auto;height:auto;object-fit:contain;background:var(--bg);padding:clamp(6px,1.2vw,10px);border-radius:var(--radius);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.lightbox-close{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;width:44px;height:44px;border:1px solid var(--line-dark);border-radius:50%;background:rgba(41,40,36,.6);color:var(--bg);font-size:22px;line-height:1;cursor:pointer}
+.lightbox-close:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 /* 比較表 */
 .compare{margin-top:40px;border-top:1px solid var(--ink)}
@@ -941,11 +952,11 @@ const SITE_CONFIG = {
             <div class="flow-head"><h4>AI 剪輯操作流程</h4><span class="tag">概念示意</span></div>
             <ol class="flow">
               <li>上傳影片素材</li>
-              <li>AI 聽寫逐字稿</li>
-              <li>設定創作目的</li>
-              <li>調整敘事架構</li>
-              <li class="human">人工確認及調整節奏</li>
-              <li>完成影片</li>
+              <li>AI 聽寫</li>
+              <li>剪毛片</li>
+              <li>上字幕</li>
+              <li class="human">審片</li>
+              <li>輸出完整影片</li>
             </ol>
             <p class="small" style="margin:20px 0 0">此流程為我個人理解的概念示意，並非工具的實際操作介面。實際功能與畫面以官方版本為準。</p>
             <div class="shot-grid" id="shots"></div>
@@ -1314,6 +1325,12 @@ const SITE_CONFIG = {
   <a data-link="referral" href="https://www.skool.com/glowstudio888/about?ref=80ffb59f3ed94bba981b9561af2d6fcb" target="_blank" rel="noopener noreferrer" tabindex="-1">立即加入 →</a>
 </div>
 
+<!-- 圖片放大檢視 -->
+<dialog class="lightbox" id="lightbox" aria-label="放大檢視圖片">
+  <button type="button" class="lightbox-close" aria-label="關閉放大檢視">✕</button>
+  <img alt="">
+</dialog>
+
 <script>
 (function(){
   const C = SITE_CONFIG;
@@ -1374,6 +1391,24 @@ const SITE_CONFIG = {
     if (!$$('figure:not(.is-hidden)', container).length) container.classList.add('is-hidden');
   }
   fillGroup($('#shots'), C.images.toolScreenshots, 'AI 剪輯實際操作截圖');
+
+  /* ---------- 操作截圖：點擊放大 ---------- */
+  const lb = $('#lightbox'), lbImg = $('img', lb);
+  if (lb && typeof lb.showModal === 'function'){
+    $$('#shots img').forEach(img => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'zoom-btn';
+      b.setAttribute('aria-label', '放大檢視：' + img.alt);
+      img.replaceWith(b); b.appendChild(img);
+      b.insertAdjacentHTML('beforeend', '<span class="zoom-hint" aria-hidden="true">點擊放大</span>');
+      b.addEventListener('click', () => {
+        lbImg.src = img.src; lbImg.alt = img.alt;
+        lb.showModal(); document.documentElement.style.overflow = 'hidden';
+      });
+    });
+    lb.addEventListener('click', e => { if (e.target !== lbImg) lb.close(); });
+    lb.addEventListener('close', () => { document.documentElement.style.overflow = ''; lbImg.removeAttribute('src'); });
+  }
   fillGroup($('#gallery'), C.images.events, '線下活動／同學交流照片', 'ratio-34');
 
   /* ---------- 三大支柱 ---------- */
