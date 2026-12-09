@@ -101,21 +101,6 @@ section{position:relative;scroll-margin-top:calc(var(--nav-h) + 8px)}
 .sub-head span{font-family:var(--serif-en);font-size:12.5px;font-weight:600;letter-spacing:.24em;color:var(--accent)}
 .sub-head h3{font-family:var(--serif-tc);font-size:clamp(20px,5.2vw,26px);letter-spacing:.06em}
 
-/* 大字引言 */
-.pull{
-  margin:clamp(56px,10vw,100px) 0;padding:clamp(36px,7vw,64px) 0;
-  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
-  font-family:var(--serif-tc);font-weight:500;
-  font-size:clamp(1.45rem, 5.6vw, 2.6rem);line-height:1.6;letter-spacing:.05em;
-  position:relative;
-}
-.pull::before{
-  content:"“";position:absolute;top:-.62em;left:0;
-  font-family:var(--serif-en);font-size:2.6em;line-height:1;color:var(--accent);
-  background:var(--bg);padding-right:.2em;
-}
-.alt .pull::before{background:var(--bg-2)}
-.dark .pull{border-color:var(--line-dark)} .dark .pull::before{background:var(--dark)}
 
 /* 按鈕 */
 .btn{
@@ -228,20 +213,6 @@ section{position:relative;scroll-margin-top:calc(var(--nav-h) + 8px)}
 /* =========================================================
    AI 系統
    ========================================================= */
-.pillar-flag{
-  display:inline-block;margin-bottom:22px;padding:4px 12px;border:1px solid var(--accent);border-radius:var(--radius);
-  font-size:12px;letter-spacing:.16em;color:var(--accent);
-}
-.values{display:grid;gap:12px;margin-top:56px}
-@media (min-width:760px){.values{grid-template-columns:1fr 1fr}}
-.value-card{padding:clamp(28px,6vw,44px);border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-2)}
-.value-card.on{background:var(--dark);color:var(--bg);border-color:var(--dark)}
-.vc-no{font-family:var(--serif-en);font-size:12px;font-weight:600;letter-spacing:.24em;color:var(--accent)}
-.vc-en{display:block;font-family:var(--serif-en);font-weight:500;font-size:clamp(28px,7.6vw,38px);line-height:1.1;letter-spacing:.03em;margin:16px 0 8px}
-.value-card h3{font-family:var(--serif-tc);font-size:19px;letter-spacing:.12em;margin-bottom:18px}
-.value-card p{font-size:15px;line-height:1.85;color:var(--muted);margin:0 0 .6em}
-.value-card.on p{color:rgba(248,246,241,.72)}
-.values-note{margin-top:14px}
 
 .vtypes{display:grid;gap:12px}
 @media (min-width:860px){.vtypes{grid-template-columns:repeat(3,1fr)}}
@@ -251,26 +222,6 @@ section{position:relative;scroll-margin-top:calc(var(--nav-h) + 8px)}
 .vtype .ico{width:28px;height:28px}
 .vtype h3{font-family:var(--serif-tc);font-size:20px;letter-spacing:.08em;margin-bottom:10px}
 .vtype p{font-size:15px;color:var(--muted);margin:0;line-height:1.85}
-.mission{
-  margin:36px 0 0;padding:28px 0 0;border-top:1px solid var(--line);
-  font-family:var(--serif-tc);font-size:clamp(18px,4.8vw,24px);line-height:1.75;letter-spacing:.05em;
-}
-.mission em{font-style:normal;color:var(--accent)}
-
-.vs{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.vs-col{padding:clamp(22px,5vw,44px) clamp(14px,4vw,40px);min-width:0}
-.vs-col.on{background:var(--dark);color:var(--bg)}
-.vs-en{display:block;font-family:var(--serif-en);font-weight:600;font-size:12px;letter-spacing:.18em;color:var(--muted);line-height:1.5}
-.vs-col.on .vs-en{color:var(--accent)}
-.vs-col h4{font-family:var(--serif-tc);font-size:clamp(14px,3.75vw,20px);letter-spacing:.02em;letter-spacing:.05em;line-height:1.5;margin:10px 0 24px}
-.vs-q small{display:block;font-size:12px;letter-spacing:.12em;color:var(--muted)}
-.vs-col.on .vs-q small{color:rgba(248,246,241,.55)}
-.vs-q b{display:block;margin-top:6px;font-weight:500;font-family:var(--serif-tc);font-size:clamp(15px,4vw,23px);line-height:1.6;letter-spacing:.02em}
-.formula{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:32px;text-align:center}
-.formula span{font-family:var(--serif-tc);font-size:clamp(17px,4.6vw,21px);letter-spacing:.08em}
-.formula i{font-style:normal;font-family:var(--serif-en);font-size:28px;color:var(--accent);line-height:1}
-@media (min-width:760px){.formula{flex-direction:row;justify-content:center;gap:24px}}
-.formula-note{text-align:center;margin-top:18px}
 
 /* 流程（概念示意） */
 .flow-box{margin-top:40px;padding:clamp(24px,5vw,40px);border:1px solid var(--line);border-radius:var(--radius)}
@@ -334,74 +285,9 @@ section{position:relative;scroll-margin-top:calc(var(--nav-h) + 8px)}
 }
 .dark .disclaimer{background:rgba(248,246,241,.05);color:rgba(248,246,241,.66)}
 
-/* =========================================================
-   成長時間軸
-   ========================================================= */
-.timeline{list-style:none;margin:64px 0 0;padding:0;position:relative}
-.timeline::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:1px;background:var(--line-dark)}
-.tl{position:relative;padding:0 0 56px 44px}
-.tl:last-child{padding-bottom:0}
-.tl::before{
-  content:"";position:absolute;left:0;top:10px;width:15px;height:15px;border-radius:50%;
-  border:1px solid var(--accent);background:var(--dark);
-}
-.tl.now::before{background:var(--accent)}
-.tl-phase{font-family:var(--serif-en);font-size:12.5px;letter-spacing:.26em;color:var(--accent);text-transform:uppercase}
-.tl-big{font-family:var(--serif-tc);font-size:clamp(1.6rem,6.4vw,2.4rem);line-height:1.4;letter-spacing:.04em;margin:6px 0 14px}
-.tl p{color:rgba(248,246,241,.72);max-width:560px;font-size:15.5px}
-@media (min-width:900px){
-  .timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:32px}
-  .timeline::before{left:0;right:0;top:7px;bottom:auto;width:auto;height:1px}
-  .tl{padding:44px 0 0}
-  .tl::before{top:0}
-  .tl-big{font-size:1.55rem}
-  .tl p{font-size:14.5px}
-}
-
-/* =========================================================
-   成長階段
-   ========================================================= */
-.stages{list-style:none;margin:64px 0 0;padding:0;display:grid;gap:12px}
-.stage{
-  position:relative;padding:26px 24px;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
-  display:grid;grid-template-columns:auto 1fr;gap:4px 20px;
-}
-.stage .sn{font-family:var(--serif-en);font-size:12px;letter-spacing:.22em;color:var(--muted);grid-column:1/-1}
-.stage h3{font-family:var(--serif-tc);font-size:24px;letter-spacing:.12em;grid-column:1/-1;margin-bottom:4px}
-.stage p{grid-column:1/-1;margin:0;color:var(--muted);font-size:15px;line-height:1.85}
-.stage.current{background:var(--dark);color:var(--bg);border-color:var(--dark)}
-.stage.current p{color:rgba(248,246,241,.7)}
-.stage.current .sn{color:var(--accent)}
-.badge{
-  position:absolute;top:-11px;right:18px;background:var(--accent);color:var(--bg);
-  font-family:var(--serif-en);font-size:11px;font-weight:600;letter-spacing:.2em;padding:3px 12px;border-radius:var(--radius);
-}
-@media (min-width:900px){
-  .stages{grid-template-columns:repeat(6,1fr);align-items:end;gap:10px}
-  .stage{padding:28px 20px;align-content:start}
-  .stage:nth-child(1){min-height:240px}
-  .stage:nth-child(2){min-height:270px}
-  .stage:nth-child(3){min-height:300px}
-  .stage:nth-child(4){min-height:330px}
-  .stage:nth-child(5){min-height:360px}
-  .stage:nth-child(6){min-height:390px}
-  .stage p{font-size:14px}
-}
-.note-box{margin-top:56px;display:grid;gap:8px;max-width:640px}
-.note-box h3{font-family:var(--serif-tc);font-size:19px;letter-spacing:.06em}
-
 .gallery{display:grid;gap:16px;margin-top:48px}
 @media (min-width:720px){.gallery{grid-template-columns:repeat(3,1fr)}}
 
-/* 學習循環 */
-.loop{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;counter-reset:l}
-.loop li{
-  counter-increment:l;border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px;
-  font-family:var(--serif-tc);font-size:17px;letter-spacing:.08em;background:var(--bg);
-}
-.loop li::before{content:counter(l, decimal-leading-zero);display:block;font-family:var(--serif-en);font-size:12px;letter-spacing:.2em;color:var(--accent);margin-bottom:4px}
-.loop-note{margin-top:14px;font-size:13px;color:var(--muted);letter-spacing:.06em}
-@media (min-width:900px){.loop{grid-template-columns:repeat(6,1fr)}}
 
 /* =========================================================
    Accordion（共用）
@@ -429,38 +315,6 @@ ul.dash li::before{content:"";position:absolute;left:0;top:.95em;width:8px;heigh
 .detail-acc{margin-top:64px}
 .detail-acc .acc-btn .t{font-family:var(--sans);font-size:15.5px;letter-spacing:.1em}
 
-/* =========================================================
-   需求檢測
-   ========================================================= */
-.checks{display:grid;gap:10px;margin-top:48px}
-@media (min-width:720px){.checks{grid-template-columns:repeat(2,1fr)}}
-.check{position:relative;display:block;cursor:pointer}
-.check input{position:absolute;opacity:0;width:1px;height:1px}
-.check span{
-  display:flex;align-items:center;gap:16px;min-height:60px;padding:14px 18px;
-  border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);
-  font-size:15.5px;line-height:1.6;transition:border-color .25s, background .25s;
-}
-.check span::before{
-  content:"";flex:none;width:18px;height:18px;border:1px solid var(--muted);border-radius:1px;
-  transition:all .25s;background-position:center;background-repeat:no-repeat;
-}
-.check input:checked+span{border-color:var(--accent);background:rgba(165,141,108,.08)}
-.check input:checked+span::before{
-  background-color:var(--accent);border-color:var(--accent);
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%23F8F6F1' stroke-width='1.6'/%3E%3C/svg%3E");
-}
-.quiz-actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.quiz-hint{font-size:13.5px;color:var(--accent);min-height:1.5em}
-.results{margin-top:40px}
-.result-list{display:grid;gap:12px}
-.result{padding:26px 24px;border:1px solid var(--line);border-left:2px solid var(--accent);background:var(--bg);border-radius:var(--radius)}
-.result .rt{font-family:var(--serif-en);font-size:12px;letter-spacing:.22em;color:var(--accent)}
-.result h3{font-family:var(--serif-tc);font-size:19px;letter-spacing:.06em;margin:4px 0 8px}
-.result p{margin:0 0 10px;font-size:15.5px}
-.result .rel{font-size:13px;color:var(--muted);margin:0}
-.result-foot{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
-.result-foot p{font-size:15px;margin-bottom:.6em}
 
 /* =========================================================
    三大支柱 / 價值堆疊
@@ -471,36 +325,16 @@ ul.dash li::before{content:"";position:absolute;left:0;top:.95em;width:8px;heigh
 .course-meta dd{margin:0;font-size:15.5px}
 .course-meta dd strong{font-family:var(--serif-tc);font-weight:500;font-size:17px;letter-spacing:.06em}
 
-.pillars{display:grid;gap:14px;margin-top:56px}
-@media (min-width:980px){.pillars{grid-template-columns:repeat(3,1fr)}}
-.pillar{display:flex;flex-direction:column;padding:clamp(26px,6vw,38px) clamp(22px,5vw,30px);background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);min-width:0}
-.p-top{display:flex;justify-content:space-between;gap:8px 12px;align-items:baseline;flex-wrap:wrap}
-.p-no{font-family:var(--serif-en);font-size:12px;font-weight:600;letter-spacing:.24em;color:var(--accent)}
-.p-q{font-size:12.5px;color:var(--muted);letter-spacing:.06em}
-.p-en{font-family:var(--serif-en);font-weight:500;font-size:clamp(30px,8vw,38px);line-height:1.1;letter-spacing:.04em;margin:18px 0 6px}
-.pillar h3{font-family:var(--serif-tc);font-size:19px;letter-spacing:.08em;margin-bottom:22px}
-.p-list{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.p-list li{font-size:13.5px;padding:3px 10px;border:1px solid var(--line);border-radius:var(--radius);line-height:1.7}
-.p-val{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:8px 12px;flex-wrap:wrap}
-.p-val small{font-size:12.5px;color:var(--muted);letter-spacing:.1em}
-.p-val b{font-family:var(--serif-en);font-weight:500;font-size:clamp(26px,7vw,32px);letter-spacing:.01em;white-space:nowrap}
 .p-extra{margin-top:16px}
 .p-extra .acc{border-top:1px solid var(--line)}
 .p-extra .acc-btn{padding:14px 0}
 .p-extra .acc-btn .t{font-family:var(--sans);font-size:14px;color:var(--muted);letter-spacing:.08em}
 .p-extra .acc-inner{padding:4px 0 18px}
-.p-link{display:inline-block;margin-top:16px;font-size:13.5px;letter-spacing:.08em;color:var(--accent);text-decoration:none}
 .mods{display:grid;gap:18px}
 .mod span{font-family:var(--serif-en);font-size:11.5px;font-weight:600;letter-spacing:.2em;color:var(--accent)}
 .mod b{display:block;font-weight:500;font-size:15px;margin:0 0 6px}
 .mod ul.dash li{font-size:14px;color:var(--muted)}
 
-.plus{margin-top:14px;padding:22px 24px;border:1px dashed rgba(165,141,108,.7);border-radius:var(--radius);display:grid;gap:12px}
-@media (min-width:760px){.plus{grid-template-columns:auto 1fr;align-items:center;gap:32px}}
-.plus-mark{font-family:var(--serif-en);font-weight:600;font-size:14px;letter-spacing:.28em;color:var(--accent)}
-.plus ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 26px}
-.plus li{font-size:15px}
-.plus li::before{content:"＋";color:var(--accent);margin-right:8px}
 
 .equation{margin-top:64px;border-top:1px solid var(--ink)}
 .eq-row{display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -511,20 +345,6 @@ ul.dash li::before{content:"";position:absolute;left:0;top:.95em;width:8px;heigh
 .eq-total .eq-name{font-family:var(--serif-tc);font-size:17px;letter-spacing:.06em}
 .eq-total .eq-val{font-size:clamp(32px,9vw,46px);line-height:1}
 
-/* 首頁快速導覽 */
-.quicknav{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
-.quicknav a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 4px;border-bottom:1px solid var(--line);text-decoration:none;font-size:14px;letter-spacing:.08em;color:var(--muted);transition:color .25s}
-.quicknav a:nth-child(odd){border-right:1px solid var(--line);padding-right:14px}
-.quicknav a:nth-child(even){padding-left:14px}
-.quicknav a::after{content:"↓";font-family:var(--serif-en);color:var(--accent)}
-.quicknav a:hover{color:var(--ink)}
-@media (min-width:820px){.quicknav{grid-template-columns:repeat(4,1fr)}.quicknav a{padding:16px 18px!important;border-right:1px solid var(--line)}.quicknav a:first-child{padding-left:0!important}.quicknav a:last-child{border-right:0}}
-
-/* 支柱補充 */
-.p-desc{font-size:14px;line-height:1.85;color:var(--muted);margin:-8px 0 18px}
-.p-check{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:6px}
-.p-check li{position:relative;padding-left:24px;font-size:14.5px;line-height:1.7}
-.p-check li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-size:13px}
 
 /* 品牌按鈕 */
 .btn-brown{background:var(--brown);border-color:var(--brown);color:var(--bg)}
@@ -545,24 +365,11 @@ ul.dash li::before{content:"";position:absolute;left:0;top:.95em;width:8px;heigh
 .ai-included p{margin:14px 0 0;font-size:clamp(15px,3.9vw,16.5px);line-height:1.9}
 .mini-tag{display:inline-block;margin:4px 0 0 0;padding:1px 10px;border-radius:999px;border:1px solid rgba(165,141,108,.6);background:rgba(165,141,108,.1);color:#7A6346;font-size:11.5px;letter-spacing:.08em;line-height:1.7;white-space:nowrap}
 .eq-name .mini-tag{display:table;margin-top:6px}
-.tuition .incl{margin:16px auto 0;max-width:440px;font-size:14px;line-height:1.9;color:var(--ink);letter-spacing:.03em}
 .pf .eq-row{grid-template-columns:20px 1fr auto;gap:10px}
 .pf .eq-name{font-size:clamp(14px,3.8vw,16px);letter-spacing:.01em}
 .pf .eq-val{font-size:clamp(19px,5.2vw,23px)}
 .pf .eq-total .eq-name{font-size:clamp(15px,4.1vw,17px)}
 .pf .eq-total .eq-val{font-size:clamp(24px,6.6vw,30px);color:var(--ink)}
-.pf-step{display:block;font-family:var(--serif-en);font-size:12px;font-weight:600;letter-spacing:.24em;color:var(--accent);margin-bottom:14px}
-.pf-down{display:flex;justify-content:center;margin:44px 0 0}
-.pf-down span{width:1px;height:44px;background:linear-gradient(var(--line),var(--accent))}
-.anchor{text-align:center;margin-top:22px}
-.anchor small{display:block;font-size:12.5px;letter-spacing:.22em;color:var(--muted);margin-bottom:4px}
-.anchor s{font-family:var(--serif-en);font-weight:500;font-size:clamp(26px,7.4vw,34px);color:#A8A39B;letter-spacing:.02em;text-decoration-thickness:1px;text-decoration-color:#8E8981}
-.tuition{text-align:center;margin-top:34px}
-.tuition .lead-in{font-family:var(--serif-tc);font-size:clamp(16px,4.6vw,20px);letter-spacing:.12em;margin:0}
-.tuition .big{font-family:var(--serif-en);font-weight:500;font-size:clamp(4.2rem,20vw,7.4rem);line-height:1;color:var(--brown);margin:16px 0 14px;white-space:nowrap;letter-spacing:.005em}
-.tuition .big small{font-size:.34em;color:var(--accent);letter-spacing:.04em;margin-right:6px;vertical-align:.14em}
-.tuition .per{font-size:13.5px;letter-spacing:.12em;color:var(--muted);margin:0}
-.tuition .per b{font-weight:500;color:var(--ink)}
 .daily-card{margin-top:40px;background:var(--bg-2);border-radius:14px;padding:30px clamp(20px,5vw,36px);text-align:center}
 .dc-row{display:grid;grid-template-columns:1fr 1fr}
 .dc-row>div{padding:4px 8px}
@@ -579,9 +386,6 @@ ul.dash li::before{content:"";position:absolute;left:0;top:.95em;width:8px;heigh
 .intro-title .name+.role{margin-top:14px}
 .life{margin:clamp(64px,11vw,110px) 0 0;padding:clamp(48px,9vw,80px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--serif-tc);font-weight:400;font-size:clamp(1.15rem,4.8vw,1.6rem);line-height:2.3;letter-spacing:.1em;color:var(--ink)}
 .life em{display:block;margin-top:18px;font-style:normal;font-weight:500;font-size:1.32em;letter-spacing:.14em;color:var(--accent);line-height:1.6}
-.motto{margin-top:64px;padding:clamp(36px,7vw,56px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;font-family:var(--serif-tc);font-weight:500;font-size:clamp(1.5rem,6.2vw,2.4rem);letter-spacing:.14em;line-height:1.6}
-.motto::before,.motto::after{content:"";display:block;width:28px;height:1px;background:var(--accent);margin:0 auto}
-.motto::before{margin-bottom:24px}.motto::after{margin-top:24px}
 .price-notes{margin-top:24px;display:grid;gap:8px}
 .price-notes p{font-size:12.5px;line-height:1.85;color:var(--muted);margin:0}
 
@@ -614,9 +418,6 @@ ul.dash li::before{content:"";position:absolute;left:0;top:.95em;width:8px;heigh
 /* =========================================================
    結尾 / 頁尾
    ========================================================= */
-.closing .title{font-size:clamp(1.8rem,7vw,3.4rem)}
-.sign{font-family:var(--serif-en);font-style:italic;font-size:26px;letter-spacing:.06em;margin:36px 0 44px}
-.sign span{font-family:var(--serif-tc);font-style:normal;font-size:17px;margin-left:8px}
 footer{padding:56px 0 calc(56px + 76px);border-top:1px solid var(--line);background:var(--bg)}
 @media (min-width:960px){footer{padding-bottom:56px}}
 footer .brand{display:inline-block;margin-bottom:22px}
@@ -642,6 +443,111 @@ footer .brand{display:inline-block;margin-bottom:22px}
 .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease, transform .9s ease}
 .js .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+
+/* =========================================================
+   v2：六大區塊精簡版
+   ========================================================= */
+/* 快速導覽：手機版第二列常駐 */
+@media (max-width:959px){
+  :root{--nav-h:92px}
+  .nav .wrap{flex-direction:column;align-items:stretch;justify-content:center;gap:0}
+  .brand{line-height:44px}
+  .nav nav{margin:0 calc(-1 * var(--pad));padding:0 var(--pad);overflow-x:auto;scrollbar-width:none}
+  .nav nav::-webkit-scrollbar{display:none}
+  .nav-links{display:flex;gap:22px;height:40px}
+  .nav-links a{font-size:13.5px;letter-spacing:.06em;white-space:nowrap}
+}
+.nav-links a.active{color:var(--ink);box-shadow:inset 0 -1px 0 var(--accent)}
+
+/* 01 Hero */
+.hero{padding:calc(var(--nav-h) + clamp(32px,8vw,110px)) 0 clamp(64px,10vw,120px)}
+.hero h1{font-size:clamp(1.9rem,8.2vw,4.4rem);line-height:1.42;margin-bottom:clamp(28px,6vw,48px)}
+.pains{display:grid;border-top:1px solid var(--line);margin:0 0 clamp(36px,7vw,56px)}
+.pain{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.pain-no{font-family:var(--serif-en);font-size:13px;letter-spacing:.14em;color:var(--accent);padding-top:4px;grid-row:span 2}
+.pain h3{font-family:var(--serif-tc);font-size:clamp(17px,4.6vw,20px);letter-spacing:.06em;line-height:1.6}
+.pain p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.8}
+@media (min-width:820px){
+  .pains{grid-template-columns:repeat(3,1fr);gap:16px;border-top:0}
+  .pain{grid-template-columns:1fr;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+  .pain-no{grid-row:auto;padding:0 0 6px}
+}
+.hero-value{font-family:var(--serif-tc);font-size:clamp(17px,4.6vw,22px);line-height:1.9;letter-spacing:.05em;margin:0 0 8px}
+.hero-life{font-family:var(--serif-tc);font-size:clamp(15px,4vw,17px);letter-spacing:.12em;color:var(--accent);margin:0 0 clamp(28px,6vw,40px)}
+
+/* 02 關於蕾菈 */
+.about-photo{max-width:460px}
+.about-story p{font-family:var(--serif-tc);font-size:clamp(16px,4.3vw,19px);line-height:1.95;letter-spacing:.04em}
+.results-head{margin:clamp(28px,6vw,40px) 0 0;font-size:12.5px;letter-spacing:.2em;color:var(--accent)}
+#about .stats{margin-top:12px}
+#about .stat{padding:20px 0}
+#about .stat-num{font-size:clamp(2.3rem,10vw,3.2rem)}
+.stat-note{margin-top:4px;font-size:13px;line-height:1.7;color:var(--muted)}
+@media (min-width:820px){#about .stats{grid-template-columns:1fr}#about .stat{padding:20px 0;border-bottom:1px solid var(--line)}#about .stat+.stat{border-left:0}#about .stat:last-child{border-bottom:0}}
+#about .life{margin-top:clamp(56px,9vw,96px)}
+
+/* 03 AI 剪輯 */
+.sols{display:grid;gap:12px}
+@media (min-width:900px){.sols{grid-template-columns:repeat(3,1fr)}}
+.sol{padding:clamp(24px,5vw,32px);border:1px solid var(--line);border-left:2px solid var(--accent);border-radius:var(--radius);background:var(--bg)}
+.sol-no{display:block;font-family:var(--serif-en);font-size:12px;font-weight:600;letter-spacing:.22em;color:var(--accent);margin-bottom:10px}
+.sol h3{font-family:var(--serif-tc);font-size:clamp(17.5px,4.6vw,20px);letter-spacing:.05em;line-height:1.6;margin-bottom:10px}
+.sol p{margin:0;font-size:15px;line-height:1.85;color:var(--muted)}
+#ai-tool .flow-box{margin-top:clamp(48px,9vw,80px)}
+.ai-note{margin:16px 0 0}
+#ai-tool .detail-acc{margin-top:40px}
+
+/* 04 學習系統 */
+.manifesto{max-width:760px;margin:0 0 clamp(32px,6vw,48px);padding:clamp(28px,6vw,44px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.manifesto .m-big{font-family:var(--serif-tc);font-weight:500;font-size:clamp(1.15rem,4.9vw,1.85rem);line-height:1.75;letter-spacing:.05em;margin:0 0 16px}
+.manifesto p:last-child{margin:0;color:var(--muted);font-size:clamp(15px,4vw,17px)}
+.gold-tag.lg{display:flex;width:fit-content;max-width:100%;margin:0;padding:12px 20px;border-radius:var(--radius);font-size:clamp(14.5px,3.9vw,16.5px);letter-spacing:.06em;color:#6E5839;font-weight:500}
+.vsys{display:grid;gap:12px;margin-top:24px}
+@media (min-width:980px){.vsys{grid-template-columns:repeat(3,1fr)}}
+.vsy{display:flex;flex-direction:column;padding:clamp(26px,6vw,36px) clamp(22px,5vw,30px);background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);min-width:0}
+.vsy.on{border-color:var(--accent)}
+.vsy-no{font-family:var(--serif-en);font-size:12px;font-weight:600;letter-spacing:.24em;color:var(--accent)}
+.vsy-en{font-family:var(--serif-en);font-weight:500;font-size:clamp(26px,7vw,34px);line-height:1.1;letter-spacing:.04em;margin:12px 0 6px}
+.vsy h3{font-family:var(--serif-tc);font-size:19px;letter-spacing:.08em;margin-bottom:10px}
+.vsy>p{margin:0;font-size:15px;line-height:1.85;color:var(--muted)}
+.vsy .p-extra{margin-top:auto;padding-top:20px}
+.p-link{display:inline-block;margin-top:auto;padding-top:20px;font-size:13.5px;letter-spacing:.08em;color:var(--accent);text-decoration:none}
+#program .gallery{margin-top:clamp(40px,8vw,64px)}
+.gallery-cap{margin:10px 0 0;text-align:right}
+#program .course-meta{margin-top:clamp(32px,6vw,48px)}
+.program-note{margin:14px 0 0}
+
+/* 05 費用 */
+.price-card{max-width:560px;margin:0 auto;text-align:center}
+.pc-label{margin:0;font-family:var(--serif-tc);font-size:clamp(16px,4.4vw,19px);letter-spacing:.2em}
+.price-card .big{font-family:var(--serif-en);font-weight:500;font-size:clamp(3.6rem,17vw,6.4rem);line-height:1;color:var(--brown);margin:14px 0 12px;white-space:nowrap;letter-spacing:.005em}
+.price-card .big small{font-size:.34em;color:var(--accent);letter-spacing:.04em;margin-right:6px;vertical-align:.14em}
+.pc-twd{margin:0;font-size:clamp(15px,4.1vw,17px);letter-spacing:.08em}
+.pc-twd b{font-family:var(--serif-en);font-weight:500;font-size:1.35em;letter-spacing:.02em}
+.price-card .daily-card{margin-top:28px;padding:22px 20px}
+.price-card .daily-card small{display:block;font-size:12.5px;letter-spacing:.16em;color:var(--muted)}
+.pc-terms{margin:24px auto 0;font-size:14.5px;line-height:1.9;color:var(--muted)}
+.pc-terms strong{font-weight:500;color:var(--brown)}
+.pc-incl{margin:14px 0 0;font-size:14.5px;line-height:1.9}
+.price-card .price-notes{text-align:left}
+.value-stack{margin-top:32px;text-align:left}
+.value-stack .equation{margin-top:0}
+
+/* 06 FAQ */
+.faq-cta{margin-top:48px}
+
+/* 手機閱讀細節 */
+@media (min-width:600px){br.sp{display:none}}
+.gold-tag.lg,.price-card p,.sol h3,.pain p{text-wrap:balance}
+@media (max-width:719px){
+  .vtype{padding:22px 20px}
+  .vt-top{margin-bottom:12px}
+  #program .gallery{grid-auto-flow:column;grid-auto-columns:78%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-left:calc(-1 * var(--pad));margin-right:calc(-1 * var(--pad));padding:0 var(--pad);scrollbar-width:none}
+  #program .gallery::-webkit-scrollbar{display:none}
+  #program .gallery .img-slot{scroll-snap-align:center}
+  .gallery-cap{text-align:left}
+  .gallery-cap::after{content:"　← 左右滑動查看"}
+}
 </style>
 </head>
 <body>
@@ -669,8 +575,9 @@ const EMBEDDED_IMAGES = {
    ・照片：目前已內嵌在本檔案中。新增照片時，可放在 images/ 資料夾並填入相對路徑，例如 "images/leila.jpg"（請勿以 / 開頭，才能支援 GitHub Pages 子目錄）。
    ・showPlaceholders：true = 未提供照片時顯示「照片位置」框；
                        false = 直接隱藏（正式上線建議改成 false）。
-   ・三大支柱的 value 為暫定的資源參考估值（非官方原價或實際獨立售價），
-     「整體參考估值」會自動加總。⚠ 正式發布前，請先確認各項估值的依據。
+   ・showValueEstimates：是否在費用區顯示「資源參考估值」。
+     pillars 的 value 為暫定估值（非官方原價或實際獨立售價），
+     ⚠ 確認估值依據前請維持 false。
    ========================================================= */
 const SITE_CONFIG = {
 
@@ -680,7 +587,7 @@ const SITE_CONFIG = {
   // 蕾菈的 Instagram（學習引導區塊按鈕）
   instagramUrl: "https://www.instagram.com/aura.beautystudio_?avpt=MTB4bW1naWFtdnh6bg%3D%3D&utm_source=qr",
 
-  // 課程價格（每月、每天金額會自動由台幣年費換算）
+  // 課程價格（每月金額會自動由台幣年費換算）
   pricing: {
     courseName: "天使傳聲機 Angel Media",
     plan: "年訂閱制",
@@ -689,11 +596,11 @@ const SITE_CONFIG = {
     term: "一年"
   },
 
-  // 個人經營成果
+  // 個人經營成果（note：數字下方的補充說明）
   stats: [
-    { value: 10000,  prefix: "",    suffix: "+", label: "IG 累積粉絲" },
-    { value: 250000, prefix: "NT$", suffix: "+", label: "單支影片變現" },
-    { value: 200000, prefix: "NT$", suffix: "+", label: "限時動態變現" }
+    { value: 10000,  prefix: "",    suffix: "+", label: "IG 累積粉絲",   note: "從 600 多位粉絲開始，第 8 個月突破萬人" },
+    { value: 250000, prefix: "NT$", suffix: "+", label: "單支影片變現", note: "第 5 個月，參加影片陪跑後達成" },
+    { value: 200000, prefix: "NT$", suffix: "+", label: "限時動態變現", note: "即使沒有發布新的 Reels" }
   ],
 
   // 照片路徑（留空 "" 代表尚未提供）
@@ -712,33 +619,19 @@ const SITE_CONFIG = {
     ]
   },
 
-  // 三大核心價值支柱
+  // 資源參考估值（預設不顯示，見上方說明）
+  showValueEstimates: false,
   pillars: [
-    {
-      no: "01", en: "KNOWLEDGE", title: "自媒體核心經營課程", stackLabel: "完整自媒體經營與變現課程", question: "我可以學到什麼？",
-      includes: ["IG 帳號定位", "人設與引流文案", "營銷內容", "限時動態變現", "私域經營與成交", "Skool 社群經營", "手機與電腦剪輯", "AI 應用與進階專題"],
-      value: 50000, valueLabel: "參考估值",
-      showModules: true
-    },
-    {
-      no: "02", en: "EXECUTION", title: "年度實戰成長資源", stackLabel: "年度實戰陪跑與學習資源", question: "有人陪我執行嗎？",
-      includes: ["線上直播教學（每月兩場）", "經營問題 QA", "大型影片陪跑（每兩個月）", "線下課程與交流（每季）"],
-      value: 34000, valueLabel: "參考估值"
-    },
-    {
-      no: "03", en: "TECHNOLOGY", title: "策略型 AI 剪輯系統", stackLabel: "策略型 AI 智能剪輯系統", question: "AI 能如何協助我的創作？",
-      desc: "不只是自動化剪輯，而是將自媒體經營邏輯、影片敘事架構及營銷變現策略，整合進 AI 創作系統。",
-      listStyle: "check",
-      includes: ["AI 自動聽寫與逐字稿", "影片敘事架構重組", "吸睛開頭設計", "增粉引流影片", "人設信任影片", "營銷變現影片", "客製化剪輯節奏", "提升創作效率與商業轉化潛力"],
-      value: 36000, valueLabel: "年度參考估值", stackTag: "已包含於年度學費",
-      link: "#ai-tool"
-    }
+    { title: "完整自媒體經營與變現課程", value: 50000 },
+    { title: "年度實戰陪跑與學習資源",   value: 34000 },
+    { title: "策略型 AI 智能剪輯系統",   value: 36000, tag: "已包含於年度學費" }
   ],
 
-  // PLUS 項目（不計價）
-  plusItems: ["持續更新的課程", "創作者學習社群", "同儕交流與合作機會"],
+  // 實戰陪跑與學習社群（區塊 04 第二張卡片內可展開）
+  execution: ["線上直播教學（每月兩場）", "經營問題 QA", "大型影片陪跑（每兩個月）", "線下課程與交流（每季）",
+              "持續更新的課程", "創作者學習社群", "同儕交流與合作機會"],
 
-  // 完整課程模組（PILLAR 01 內可展開）
+  // 完整課程模組（區塊 04 第一張卡片內可展開）
   modules: [
     { title: "IG 帳號定位",   items: ["人設定位", "目標受眾分析", "IG 自介與帳號佈置", "置頂影片規劃", "行銷漏斗"] },
     { title: "文案與內容創作", items: ["人設故事文案", "利他型內容", "營銷文案", "吸睛開頭", "AI 文案應用"] },
@@ -746,34 +639,8 @@ const SITE_CONFIG = {
     { title: "私域經營與成交", items: ["留言機器人", "ManyChat 應用", "攻略引流", "私訊成交 SOP"] },
     { title: "剪輯全攻略",     items: ["手機剪輯", "電腦剪輯", "影片拍攝技巧", "剪輯接案相關教學"] },
     { title: "Skool 社群經營", items: ["社群定位", "社群建立", "內容規劃", "IG 導流", "私域經營"] },
-    { title: "AI 與進階專題",  items: ["Claude AI 應用", "輪播貼文製作", "線上招商等進階專題", "AI 天使剪片機（價值計入 PILLAR 03）"] }
-  ],
-
-  // 需求檢測
-  quizOptions: [
-    { text: "想經營自媒體，但不知道從哪裡開始", type: "position" },
-    { text: "不知道自己的帳號定位",             type: "position" },
-    { text: "不知道要拍什麼內容",               type: "create" },
-    { text: "剪片太耗時間",                     type: "efficiency" },
-    { text: "有流量卻沒有變現",                 type: "client" },
-    { text: "有客人詢問卻沒有成交",             type: "client" },
-    { text: "想透過限時動態吸引客戶",           type: "client" },
-    { text: "想建立個人品牌",                   type: "position" },
-    { text: "想認識一起成長的創作者",           type: "community" },
-    { text: "想透過 AI 提升創作效率",           type: "efficiency" }
-  ],
-  quizResults: {
-    position:   { en: "POSITIONING", title: "定位需求", advice: "優先學習帳號定位及受眾分析。",
-                  related: "可以先看：PILLAR 01 ─ MODULE 01 IG 帳號定位" },
-    create:     { en: "CONTENT",     title: "創作需求", advice: "優先學習選題、文案及影片架構。",
-                  related: "可以先看：MODULE 02 文案與內容創作、PILLAR 02 影片陪跑" },
-    efficiency: { en: "EFFICIENCY",  title: "效率需求", advice: "優先了解創作流程及 AI 剪輯工具。",
-                  related: "可以先看：PILLAR 03 策略型 AI 剪輯系統、MODULE 05 剪輯全攻略" },
-    client:     { en: "CLIENTS",     title: "獲客需求", advice: "優先學習信任建立、營銷內容及私訊成交。",
-                  related: "可以先看：MODULE 03 限時動態經營、MODULE 04 私域經營與成交" },
-    community:  { en: "COMMUNITY",   title: "環境需求", advice: "善用影片陪跑、直播及社群交流。",
-                  related: "可以先看：PILLAR 02 年度實戰成長資源、創作者學習社群" }
-  }
+    { title: "AI 與進階專題",  items: ["Claude AI 應用", "輪播貼文製作", "線上招商等進階專題", "AI 天使剪片機"] }
+  ]
 };
 </script>
 
@@ -781,64 +648,58 @@ const SITE_CONFIG = {
 <header class="nav" id="nav">
   <div class="wrap">
     <a href="#top" class="brand">LEILA'S NOTES</a>
-    <nav aria-label="主要導覽">
+    <nav aria-label="快速導覽">
       <ul class="nav-links">
-        <li><a href="#story">關於蕾菈</a></li>
-        <li><a href="#ai-tool">AI 剪輯工具</a></li>
-        <li><a href="#curriculum">完整課程介紹</a></li>
-        <li><a href="#pricing">課程費用與加入</a></li>
+        <li><a href="#about">關於蕾菈</a></li>
+        <li><a href="#ai-tool">AI 剪輯</a></li>
+        <li><a href="#program">學習系統</a></li>
+        <li><a href="#pricing">費用</a></li>
+        <li><a href="#faq">常見問題</a></li>
       </ul>
     </nav>
-    <a href="#pricing" class="nav-mobile-link">課程費用</a>
     <a class="nav-cta" data-link="referral" href="https://www.skool.com/glowstudio888/about?ref=80ffb59f3ed94bba981b9561af2d6fcb" target="_blank" rel="noopener noreferrer">加入學習社群 ↗</a>
   </div>
 </header>
 
 <main id="top">
 
-<!-- ===================== HERO ===================== -->
+<!-- ===================== 01 痛點共鳴與核心價值 ===================== -->
 <section class="hero">
   <div class="wrap">
     <p class="eyebrow reveal">LEILA'S CREATOR NOTES</p>
-    <h1 class="reveal">經營得更輕鬆，<br>變現卻<em>更穩定</em>。</h1>
-    <p class="lead reveal">從日常分享到商業變現，<br>公開我正在學習的自媒體經營系統，<br>以及近期讓我驚豔的 AI 創作工具。</p>
+    <h1 class="reveal">想認真經營自媒體，<br>卻總是卡在<em>影片製作</em>？</h1>
+
+    <div class="pains reveal">
+      <article class="pain"><span class="pain-no">01</span><h3>不知道怎麼剪</h3><p>拍了很多素材，卻不知道哪些該留、哪些該刪。</p></article>
+      <article class="pain"><span class="pain-no">02</span><h3>剪片太耗時間</h3><p>每次製作影片都花掉好幾個小時，想穩定更新卻力不從心。</p></article>
+      <article class="pain"><span class="pain-no">03</span><h3>不知道怎麼吸引人</h3><p>想製作讓觀眾願意看下去的影片，卻不知道如何安排內容與節奏。</p></article>
+    </div>
+
+    <p class="hero-value reveal">從內容策略到 AI 輔助剪輯，<br>讓妳更有方向、更有效率地經營自媒體。</p>
+    <p class="hero-life reveal">把時間留給創作，也留給生活。</p>
     <div class="hero-actions reveal">
-      <a href="#ai-tool" class="btn btn-solid">探索我的學習資源 <span class="arr r">→</span></a>
-      <a href="#curriculum" class="btn btn-ghost">查看完整課程</a>
+      <a href="#ai-tool" class="btn btn-solid">了解 AI 剪輯工具 <span class="arr r">→</span></a>
+      <a href="#pricing" class="btn btn-ghost">查看課程與費用</a>
     </div>
-
-    <div class="stats reveal" id="stats">
-      <div class="stat"><div class="stat-num">10,000+</div><div class="stat-label">IG 累積粉絲</div></div>
-      <div class="stat"><div class="stat-num">NT$250,000+</div><div class="stat-label">單支影片變現</div></div>
-      <div class="stat"><div class="stat-num">NT$200,000+</div><div class="stat-label">限時動態變現</div></div>
-    </div>
-    <p class="small stats-note reveal">以上為蕾菈個人經營成果，非課程收益保證，實際成果因人而異。</p>
-
-    <nav class="quicknav reveal" aria-label="快速導覽">
-      <a href="#story">關於蕾菈</a>
-      <a href="#ai-tool">AI 剪輯工具</a>
-      <a href="#curriculum">完整課程介紹</a>
-      <a href="#pricing">課程費用與加入</a>
-    </nav>
   </div>
 </section>
 
-<!-- ===================== 我的故事 ===================== -->
-<section class="section alt" id="story">
+<!-- ===================== 02 關於蕾菈・我的真實學習成果 ===================== -->
+<section class="section alt" id="about">
   <div class="wrap">
-    <p class="eyebrow reveal">WHY AI?</p>
+    <p class="eyebrow reveal">ABOUT LEILA</p>
     <h2 class="title intro-title reveal"><span class="name">我是蕾菈</span><span class="role">一位黑眼圈遮瑕師</span><span class="role">美業技術講師</span></h2>
 
     <div class="two-col">
-      <figure class="img-slot ratio-45 reveal" data-img="portrait" data-label="個人工作照／剪輯工作照"></figure>
-      <div class="prose reveal">
-        <p>身為美業人，我的時間跟體力都是有限的。</p>
-        <p>有時候服務完一整天的客人，回到家真的沒有多餘的力氣剪片。</p>
-        <p>但我很清楚，每一支有策略的影片，都有機會為我的事業帶來收入。</p>
-        <p>所以對我來說，現在的課題已經不是如何透過自媒體變現，而是如何提高創作效率，讓自己能更輕鬆地經營。</p>
-        <p>剛好這時候，老師推出了 AI 剪輯系統，對我來說簡直是一大福音！</p>
-        <p>透過前期的訓練與調整，讓 AI 越來越理解我的創作需求，逐步優化我的影片製作流程。</p>
-        <p>這也是我現階段正在研究的方向。</p>
+      <figure class="img-slot ratio-45 reveal about-photo" data-img="portrait" data-label="個人工作照／剪輯工作照"></figure>
+      <div class="reveal">
+        <div class="prose about-story">
+          <p>身為美業創業者，我需要兼顧服務客人、技術教學及自媒體經營。</p>
+          <p>我希望提升的不是工作量，<br>而是內容製作的效率。</p>
+        </div>
+        <p class="results-head">我的真實學習成果</p>
+        <div class="stats" id="stats"></div>
+        <p class="small stats-note">以上為蕾菈個人經營成果，非課程收益保證，實際成果因人而異。</p>
       </div>
     </div>
 
@@ -846,41 +707,32 @@ const SITE_CONFIG = {
   </div>
 </section>
 
-<!-- ===================== AI 系統（PILLAR 03） ===================== -->
+<!-- ===================== 03 AI 剪輯如何幫助妳 ===================== -->
 <section class="section" id="ai-tool">
   <div class="wrap">
-    <p class="eyebrow reveal">AI-POWERED CONTENT SYSTEM</p>
-    <span class="pillar-flag reveal">PILLAR 03 · 第三大核心價值</span>
-    <h2 class="title reveal">不只提升剪輯效率，<br>更讓每一支影片<br>有明確的商業目的。</h2>
-    <div class="ai-included reveal">
-      <span class="gold-tag">年度會員專享｜無須額外付費</span>
-      <p>目前 AI 智能剪輯系統已包含在年度訂閱方案中，完成年度訂閱即可使用，不需要另外購買工具。</p>
-    </div>
-    <div class="prose reveal">
-      <p class="lead">由自媒體課程團隊開發，將自媒體經營策略、內容創作邏輯與營銷思維融入 AI 剪輯流程。</p>
-      <p class="lead">這套系統不只是協助創作者完成影片，更能根據不同的創作目的，協助規劃影片的內容架構。</p>
-    </div>
+    <p class="eyebrow reveal">HOW AI HELPS</p>
+    <h2 class="title reveal">AI 剪輯如何幫助妳</h2>
 
-    <!-- 雙重價值 -->
-    <div class="values">
-      <article class="value-card reveal">
-        <span class="vc-no">VALUE 01</span>
-        <span class="vc-en">TIME<br>EFFICIENCY</span>
-        <h3>創作效率</h3>
-        <p>降低逐字稿整理、內容重組、影片架構規劃及剪輯的時間成本。</p>
+    <div class="sols">
+      <article class="sol reveal">
+        <span class="sol-no">PAIN 01</span>
+        <h3>素材太多，不知道怎麼取捨</h3>
+        <p>透過 AI 聽寫、素材篩選及敘事重組，協助整理毛片，降低剪輯起步的門檻。</p>
       </article>
-      <article class="value-card on reveal">
-        <span class="vc-no">VALUE 02</span>
-        <span class="vc-en">BUSINESS<br>POTENTIAL</span>
-        <h3>內容商業價值</h3>
-        <p>將增粉、信任建立、營銷變現等自媒體經營目的融入影片創作流程。</p>
-        <p>協助創作者製作具有明確商業目的的內容，提升內容獲客與變現的潛力。</p>
+      <article class="sol reveal">
+        <span class="sol-no">PAIN 02</span>
+        <h3>剪輯太花時間</h3>
+        <p>透過 AI 輔助剪輯、字幕及節奏調整，減少重複性的製作工作。</p>
+      </article>
+      <article class="sol reveal">
+        <span class="sol-no">PAIN 03</span>
+        <h3>不知道怎麼製作有吸引力的影片</h3>
+        <p>依據影片的創作目的，協助設計開頭鉤子、內容架構及影片節奏。</p>
       </article>
     </div>
-    <p class="small values-note reveal">AI 協助的是創作流程與內容規劃。實際成效仍取決於產業、執行與市場狀況，使用 AI 不代表必然提高收入。</p>
 
-    <!-- 三種策略型影片 -->
-    <div class="sub-head reveal"><span>3 STRATEGIC VIDEO TYPES</span><h3>三種策略型影片</h3></div>
+    <!-- 不同創作目的 -->
+    <div class="sub-head reveal"><span>BY PURPOSE</span><h3>依創作目的，規劃不同影片</h3></div>
     <div class="vtypes">
       <article class="vtype reveal">
         <div class="vt-top"><span class="vt-no">01 ｜ GROWTH</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></div>
@@ -898,31 +750,26 @@ const SITE_CONFIG = {
         <p>協助整理受眾痛點、服務價值及營銷內容架構，讓影片具備更明確的獲客與轉化目的。</p>
       </article>
     </div>
-    <p class="mission reveal">不是每一支影片都要追求高流量，<br>而是每一支影片都應該有<em>自己的任務</em>。</p>
 
-    <!-- 差異化對照 -->
-    <div class="sub-head reveal"><span>EDITING vs. STRATEGY</span><h3>從「剪完」到「有目的」</h3></div>
-    <div class="vs reveal">
-      <div class="vs-col">
-        <span class="vs-en">EDITING</span>
-        <h4>一般剪輯工具</h4>
-        <div class="vs-q"><small>主要解決</small><b>怎麼把影片剪完？</b></div>
-      </div>
-      <div class="vs-col on">
-        <span class="vs-en">STRATEGIC CREATION</span>
-        <h4>策略型 AI 創作系統</h4>
-        <div class="vs-q"><small>進一步協助</small><b>這支影片要達成什麼目的？</b></div>
-      </div>
+    <!-- 操作流程 + 實際畫面 -->
+    <div class="flow-box reveal">
+      <div class="flow-head"><h4>AI 剪輯操作流程</h4></div>
+      <ol class="flow">
+        <li>上傳影片素材</li>
+        <li>AI 聽寫</li>
+        <li>剪毛片</li>
+        <li>上字幕</li>
+        <li class="human">審片</li>
+        <li>輸出完整影片</li>
+      </ol>
+      <div class="shot-grid" id="shots"></div>
     </div>
-    <div class="formula reveal" aria-label="影片製作效率 加 自媒體經營邏輯 加 內容營銷策略">
-      <span>影片製作效率</span><i>＋</i><span>自媒體經營邏輯</span><i>＋</i><span>內容營銷策略</span>
-    </div>
-    <p class="small formula-note reveal">以上為功能定位與個人使用觀察，並非指其他 AI 剪輯工具不具備相關功能。</p>
+    <p class="small ai-note reveal">AI 協助的是剪輯流程與內容規劃，仍需要創作者判斷與人工調整。使用 AI 不代表必然提高流量或收入。</p>
 
     <!-- 可展開的詳細內容 -->
     <div class="acc detail-acc reveal">
       <div class="acc-item">
-        <button class="acc-btn" aria-expanded="false"><span class="t">查看功能細節、操作流程與我的使用心得</span><span class="pm"></span></button>
+        <button class="acc-btn" aria-expanded="false"><span class="t">查看功能細節與我的使用心得</span><span class="pm"></span></button>
         <div class="acc-panel"><div><div class="acc-inner">
 
           <div class="grid-cards">
@@ -946,19 +793,6 @@ const SITE_CONFIG = {
               <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12h3l2-5.5 3.5 11 3-8 2 2.5h5.5"/></svg></div>
               <h3>影片節奏調整</h3><p>創作者可依照自己的需求調整影片節奏。</p>
             </article>
-          </div>
-
-          <div class="flow-box">
-            <div class="flow-head"><h4>AI 剪輯操作流程</h4></div>
-            <ol class="flow">
-              <li>上傳影片素材</li>
-              <li>AI 聽寫</li>
-              <li>剪毛片</li>
-              <li>上字幕</li>
-              <li class="human">審片</li>
-              <li>輸出完整影片</li>
-            </ol>
-            <div class="shot-grid" id="shots"></div>
           </div>
 
           <div class="compare" role="table" aria-label="AI 剪輯工具比較">
@@ -990,8 +824,7 @@ const SITE_CONFIG = {
           <div class="review prose">
             <h4>我的使用心得</h4>
             <p>最讓我驚豔的是，它不只是幫我剪片，而是連影片的內容架構與創作目的都考慮進去了。</p>
-            <p>這種將自媒體經營策略整合進剪輯流程的設計，是我目前接觸過的其他工具中，比較少看到的。</p>
-            <p>不過，AI 仍然需要創作者判斷、訓練與人工調整，並非完全取代創作能力。</p>
+            <p>透過前期的訓練與調整，AI 會越來越理解我的創作需求，但仍然需要創作者判斷與人工調整，並非完全取代創作能力。</p>
             <p class="disclaimer">以上比較僅代表我個人的使用觀察，不是完整的市場評測。不同工具持續更新，實際功能請以各產品官方說明為準。</p>
           </div>
 
@@ -1001,212 +834,83 @@ const SITE_CONFIG = {
   </div>
 </section>
 
-<!-- ===================== 成長歷程 ===================== -->
-<section class="section dark" id="journey">
+<!-- ===================== 04 完整的自媒體學習系統 ===================== -->
+<section class="section alt" id="program">
   <div class="wrap">
-    <p class="eyebrow reveal">MY CREATOR JOURNEY</p>
-    <h2 class="title reveal">從600多位粉絲，<br>到建立自己的變現系統。</h2>
+    <p class="eyebrow reveal">MORE THAN A TOOL</p>
+    <h2 class="title reveal">不只是剪輯工具，<br>而是完整的<br class="sp">自媒體學習系統。</h2>
 
-    <ol class="timeline">
-      <li class="tl reveal">
-        <div class="tl-phase">The Start · 起點</div>
-        <div class="tl-big">從600多位粉絲開始</div>
-        <p>剛開始接觸課程時，我跟很多正在經營自媒體的人一樣，希望自己的事業能有所突破。</p>
-        <p>我開始按照課程內容一步一步執行，先做好定位，再學習如何透過不同類型的內容，吸引陌生人、建立信任，最後讓客人願意為我的專業買單。</p>
-      </li>
-      <li class="tl reveal">
-        <div class="tl-phase">Month 5 · 第5個月</div>
-        <div class="tl-big">單支影片變現超過25萬</div>
-        <p>我參加每一期的影片陪跑，把學到的策略真正運用在自己的帳號上。</p>
-      </li>
-      <li class="tl reveal">
-        <div class="tl-phase">Month 8 · 第8個月</div>
-        <div class="tl-big">IG 粉絲突破萬人</div>
-        <p>我逐漸掌握了不同影片的經營目的，也建立起自己的獲客與變現模式。</p>
-      </li>
-      <li class="tl reveal">
-        <div class="tl-phase">Now · 現在</div>
-        <div class="tl-big">限時動態變現20萬+</div>
-        <p>到現在，即使沒有發布新的 Reels，我也曾透過限時動態創造20萬元以上的收入。</p>
-      </li>
-      <li class="tl now reveal">
-        <div class="tl-phase">Next · 下一階段</div>
-        <div class="tl-big">AI 創作效率優化</div>
-        <p>現在的我，正在透過 AI 優化已經跑通的經營模式，把更多時間還給自己的工作與生活。</p>
-      </li>
-    </ol>
-
-    <blockquote class="pull reveal">自媒體真正的價值，<br>不只是累積粉絲，<br>而是建立能持續創造商業成果的經營能力。</blockquote>
-    <p class="small reveal">以上數據皆為我的個人經營經驗，並非課程成果保證。每個人的產業、執行程度與市場狀況不同，實際成果因人而異。</p>
-  </div>
-</section>
-
-<!-- ===================== 六個成長階段 ===================== -->
-<section class="section alt" id="system">
-  <div class="wrap">
-    <p class="eyebrow reveal">THE GROWTH SYSTEM</p>
-    <h2 class="title reveal">我不是一次學會所有事情，<br>而是一步一步建立自己的能力。</h2>
-
-    <ol class="stages">
-      <li class="stage reveal"><span class="sn">STAGE 01</span><h3>定位</h3><p>找到自己的特色、目標客群與經營方向。</p></li>
-      <li class="stage reveal"><span class="sn">STAGE 02</span><h3>引流</h3><p>理解選題策略，透過內容吸引陌生受眾。</p></li>
-      <li class="stage reveal"><span class="sn">STAGE 03</span><h3>信任</h3><p>透過人設故事、價值觀與日常分享，建立粉絲對自己的好感與信任。</p></li>
-      <li class="stage reveal"><span class="sn">STAGE 04</span><h3>變現</h3><p>透過營銷內容、限時動態與私訊，吸引潛在客戶諮詢及成交。</p></li>
-      <li class="stage reveal"><span class="sn">STAGE 05</span><h3>穩定</h3><p>復盤內容成效，複製有效策略，建立可持續的經營模式。</p></li>
-      <li class="stage current reveal"><span class="badge">MY CURRENT STAGE</span><span class="sn">STAGE 06</span><h3>效率</h3><p>導入 AI 工具，降低內容製作成本，優化已經建立的經營流程。</p></li>
-    </ol>
-
-    <div class="note-box reveal">
-      <h3>每個人的卡關點不同。</h3>
-      <p class="muted">不需要等到所有能力都學會才開始。找到現階段最需要突破的問題，再投入適合的學習資源。</p>
+    <div class="manifesto reveal">
+      <p class="m-big">剪得快，不代表剪得好。<br>剪得好看，<br class="sp">也不代表能吸引到對的受眾。</p>
+      <p>真正重要的是，妳是否知道自己為什麼要拍這支影片，以及希望透過它達成什麼目的。</p>
     </div>
-  </div>
-</section>
 
-<!-- ===================== 學習環境 ===================== -->
-<section class="section" id="environment">
-  <div class="wrap">
-    <p class="eyebrow reveal">GROW TOGETHER</p>
-    <h2 class="title reveal">比起一堂課，<br>我更珍惜這個環境。</h2>
+    <p class="gold-tag lg reveal">年度會員專享 AI 剪輯工具，無須額外付費。</p>
 
-    <div class="prose reveal">
-      <p>一個人經營自媒體，其實很容易遇到瓶頸。</p>
-      <p>尤其當身邊沒有人跟你做著相同的事情，遇到問題不知道可以問誰，也很難長期維持創作的動力。</p>
-      <p>但在這個環境裡，我認識了很多同樣在經營自媒體的同學。我們會在線下活動交流、互相協助拍攝、分享經驗，也會看見彼此的成長。</p>
-      <p>當我看見身邊的人不斷突破，我也會更有動力去突破自己。</p>
-      <p>如果你今天點進這個頁面，是因為你也希望自己的工作與事業有所突破，我想我們可能有一些相似的地方。</p>
-      <p>我們都希望自己能持續進步，也希望有一天，能擁有更多選擇自己生活方式的能力。</p>
-      <p>這也是我想把這個學習資源分享給你的原因。</p>
+    <div class="vsys">
+      <article class="vsy reveal">
+        <span class="vsy-no">01</span>
+        <div class="vsy-en">KNOWLEDGE</div>
+        <h3>自媒體經營底層邏輯</h3>
+        <p>學習帳號定位、內容策略及不同目的的影片創作。</p>
+        <div class="p-extra"><div class="acc"><div class="acc-item">
+          <button class="acc-btn" aria-expanded="false"><span class="t" id="modules-label">展開完整課程模組</span><span class="pm"></span></button>
+          <div class="acc-panel"><div><div class="acc-inner"><div class="mods" id="modules"></div></div></div></div>
+        </div></div></div>
+      </article>
+      <article class="vsy reveal">
+        <span class="vsy-no">02</span>
+        <div class="vsy-en">PRACTICE</div>
+        <h3>實戰陪跑與學習社群</h3>
+        <p>透過實際執行、回饋與調整，將學到的知識運用在自己的帳號。</p>
+        <div class="p-extra"><div class="acc"><div class="acc-item">
+          <button class="acc-btn" aria-expanded="false"><span class="t">展開陪跑與社群資源</span><span class="pm"></span></button>
+          <div class="acc-panel"><div><div class="acc-inner"><ul class="dash" id="exec-list"></ul></div></div></div>
+        </div></div></div>
+      </article>
+      <article class="vsy on reveal">
+        <span class="vsy-no">03</span>
+        <div class="vsy-en">AI TOOL</div>
+        <h3>AI 智能剪輯工具</h3>
+        <p>協助提升影片製作效率，降低剪輯負擔。</p>
+        <a class="p-link" href="#ai-tool">看 AI 剪輯如何幫助妳 ↑</a>
+      </article>
     </div>
 
     <div class="gallery" id="gallery"></div>
-
-    <blockquote class="pull reveal">把自己放在一個，<br>會讓自己持續成長的環境裡。</blockquote>
-  </div>
-</section>
-
-<!-- ===================== 影片陪跑 ===================== -->
-<section class="section alt" id="practice">
-  <div class="wrap">
-    <p class="eyebrow reveal">LEARN BY DOING</p>
-    <h2 class="title reveal">如果你是新手，<br>請一定要好好利用陪跑資源。</h2>
-
-    <div class="prose reveal">
-      <p>我自己每一期的影片陪跑都有參加。</p>
-      <p>因為看懂課程，跟真正做出影片，是兩件不同的事情。</p>
-      <p>陪跑的價值，是在短時間內密集練習，把學到的選題、腳本、影片架構及營銷策略，真正運用在自己的帳號上。</p>
-      <p>透過實際執行、回饋與調整，才能慢慢建立獨立創作的能力。這也是我能夠持續累積成果的重要原因。</p>
-    </div>
-
-    <ol class="loop reveal" aria-label="學習循環">
-      <li>學習策略</li><li>實際創作</li><li>接收回饋</li><li>修改優化</li><li>發布驗證</li><li>累積經驗</li>
-    </ol>
-    <p class="loop-note reveal">↻ 一次又一次的循環，慢慢變成自己的能力。</p>
-
-    <p class="motto reveal">真正的改變來自於執行</p>
-  </div>
-</section>
-
-<!-- ===================== 需求檢測 ===================== -->
-<section class="section" id="quiz">
-  <div class="wrap">
-    <p class="eyebrow reveal">IS THIS FOR YOU?</p>
-    <h2 class="title reveal">你現在最想突破的是什麼？</h2>
-    <p class="lead reveal">可以複選。勾選後，我會整理出對應的學習方向給你參考。</p>
-
-    <form id="quiz-form" class="reveal" onsubmit="return false">
-      <div class="checks" id="quiz-options"></div>
-      <div class="quiz-actions">
-        <button type="button" class="btn btn-solid" id="quiz-submit">查看我的學習方向</button>
-        <button type="button" class="btn btn-ghost is-hidden" id="quiz-reset">重新選擇</button>
-        <span class="quiz-hint" id="quiz-hint" aria-live="polite"></span>
-      </div>
-    </form>
-
-    <div class="results is-hidden" id="quiz-results" aria-live="polite">
-      <div class="result-list" id="result-list"></div>
-      <div class="result-foot">
-        <p>不需要一次解決所有問題，先找到現階段最值得突破的方向。</p>
-        <p class="muted">如果你只需要基礎剪輯功能，也可以先比較其他單獨付費的工具。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== 三大核心價值支柱 ===================== -->
-<section class="section alt" id="curriculum">
-  <div class="wrap">
-    <p class="eyebrow reveal">INSIDE THE PROGRAM</p>
-    <h2 class="title reveal">我正在學習的<br>自媒體經營系統。</h2>
+    <p class="small gallery-cap reveal">線下課程與同學交流</p>
 
     <dl class="course-meta reveal">
       <div><dt>課程名稱</dt><dd><strong>天使傳聲機 Angel Media</strong></dd></div>
       <div><dt>講師</dt><dd>施宇緹 Peggy</dd></div>
-      <div><dt>課程定位</dt><dd>從帳號定位、內容創作、增粉、信任建立，到獲客與成交變現的學習社群。</dd></div>
     </dl>
-
-    <div class="sub-head reveal"><span>3 CORE PILLARS</span><h3>三大核心價值支柱</h3></div>
-    <div class="pillars" id="pillars"></div>
-
-    <div class="plus reveal">
-      <span class="plus-mark">PLUS</span>
-      <ul id="plus-list"></ul>
-    </div>
-
-    <p class="disclaimer reveal">各支柱金額為個人參考估值，非官方原價或單項販售價格；功能相近的資源只計算一次。活動頻率、參加條件、AI 使用額度及是否有額外費用，以官方公告為準。部分進階內容可能須完成指定任務才能解鎖。</p>
+    <p class="small program-note reveal">課程內容可能持續更新。活動頻率、參加條件及 AI 使用額度，以官方最新公告為準；部分進階內容可能須完成指定任務才能解鎖。</p>
   </div>
 </section>
 
-<!-- ===================== 價格揭曉 ===================== -->
+<!-- ===================== 05 課程費用與加入方式 ===================== -->
 <section class="section" id="pricing">
   <div class="wrap">
-    <p class="eyebrow reveal">YOUR NEXT CHAPTER</p>
-    <h2 class="title reveal">用一份訂閱，<br>建立三種事業成長能力。</h2>
+    <p class="eyebrow reveal">PRICING</p>
+    <h2 class="title reveal">課程費用與加入方式</h2>
 
-    <div class="pf">
-
-      <!-- 1. 價值堆疊 -->
-      <div class="reveal">
-        <span class="pf-step">THE FULL VALUE</span>
-        <div class="equation" id="equation" aria-label="價值堆疊"></div>
+    <div class="price-card reveal">
+      <p class="pc-label">年度訂閱</p>
+      <div class="big"><small>US$</small><span data-price="usdNum">1,199</span></div>
+      <p class="pc-twd">約新台幣 <b>NT$<span data-price="annual">39,500</span></b> 元</p>
+      <div class="daily-card">
+        <small>平均每月約</small>
+        <span class="dc-num"><i>NT$</i><span data-price="monthly">3,292</span></span>
       </div>
-
-      <div class="pf-down" aria-hidden="true"><span></span></div>
-
-      <!-- 2. 價格錨定 + 3. 實際學費 -->
-      <div class="reveal">
-        <div class="anchor">
-          <small>完整學習資源估值</small>
-          <s>NT$<span data-price="valueTotal">120,000</span></s>
-        </div>
-        <div class="tuition">
-          <p class="lead-in">現在加入，年度學費僅需</p>
-          <div class="big"><small>NT$</small><span data-price="annual">39,500</span></div>
-          <p class="per">年度訂閱 ・ 一次支付 <b data-price="usd">US$1,199</b></p>
-          <p class="incl">包含完整課程、實戰陪跑、AI 剪輯系統及社群學習資源，AI 工具無須額外加價。</p>
-        </div>
-      </div>
-
-      <!-- 4. 每月／每天 -->
-      <div class="daily-card reveal">
-        <div class="dc-row">
-          <div><small>平均每月約</small><span class="dc-num"><i>NT$</i><span data-price="monthly">3,292</span></span></div>
-          <div><small>每天約</small><span class="dc-num"><i>NT$</i><span data-price="daily">108</span></span></div>
-        </div>
-        <p class="dc-copy">用每天一杯咖啡的成本，<br>學習如何透過自媒體開發客源、<br>建立個人品牌，提升事業變現能力。</p>
-      </div>
-
-      <!-- 5. 行動按鈕 -->
-      <div class="pf-cta reveal">
+      <p class="pc-terms"><strong>年度一次性付款，並非月繳方案。</strong><br>每月金額為平均換算，<br class="sp">實際金額依匯率及相關費用而定。</p>
+      <p class="pc-incl">包含完整課程、實戰陪跑、學習社群及 AI 剪輯工具。</p>
+      <div class="pf-cta">
         <a class="btn btn-brown btn-block" data-link="referral" href="https://www.skool.com/glowstudio888/about?ref=80ffb59f3ed94bba981b9561af2d6fcb" target="_blank" rel="noopener noreferrer">立即加入學習社群 <span class="arr">↗</span></a>
       </div>
-
-      <!-- 6. 價格說明 -->
-      <div class="price-notes reveal">
-        <p>採年度訂閱制，一次支付 <span data-price="usd">US$1,199</span>，實際台幣金額依刷卡匯率及相關手續費為準。每月金額為平均成本換算，非月繳方案。</p>
-        <p>資源估值為個人參考估值，非官方原價或單項販售價格。</p>
+      <div class="price-notes">
         <p>訂閱可能於到期時自動續訂；退款規則、AI 使用額度、活動參加資格及到期後權限，以官方最新公告與結帳頁面為準。</p>
       </div>
+      <div class="value-stack is-hidden" id="value-stack"></div>
     </div>
 
     <!-- 學習引導 -->
@@ -1214,20 +918,16 @@ const SITE_CONFIG = {
       <p class="eyebrow">A LITTLE NOTE FROM LEILA</p>
       <h3 class="title">加入後，記得回來找我 ♡</h3>
       <div class="prose">
-        <p>如果你透過上方連結完成年度訂閱，記得一定要回來跟我說一聲唷！</p>
-        <p>我知道，剛加入一個學習環境，面對這麼豐富的課程資源，很容易不知道自己該從哪裡開始。</p>
-        <p>所以我想撥一點時間，了解你目前的帳號、經營狀況，以及你最想提升的能力，幫你規劃適合現階段的學習方向。</p>
-        <p>讓你更清楚自己應該先學什麼、接下來該做什麼，以及如何善用社群裡的實戰陪跑資源。</p>
-        <p>希望透過我的學習經驗，能讓你少走一些冤枉路，更有方向地開始。</p>
-        <p>期待看見你的成長 ♡</p>
+        <p>如果妳透過上方連結完成年度訂閱，記得回來跟我說一聲。</p>
+        <p>剛加入時課程資源很豐富，很容易不知道從哪裡開始。我會先了解妳目前的帳號與經營狀況，幫妳整理適合現階段的學習方向。</p>
         <p class="note-sign">Leila<span>蕾菈</span></p>
       </div>
 
       <ul class="guide">
-        <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span><span class="gn">01</span><b>帳號初步檢視</b><p>了解你目前的經營狀況</p></li>
+        <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span><span class="gn">01</span><b>帳號初步檢視</b><p>了解妳目前的經營狀況</p></li>
         <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V14M10 20V9M16 20V4"/><path d="M14 6l2-2 2 2"/></svg></span><span class="gn">02</span><b>能力提升方向</b><p>找出現階段需要突破的問題</p></li>
-        <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="5.5" r="2"/><path d="M7.5 18.5H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7.5"/></svg></span><span class="gn">03</span><b>個人化學習路徑</b><p>規劃適合你的課程觀看順序</p></li>
-        <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="7.5" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 20c.5-3.6 2.7-5.5 5.5-5.5s5 1.9 5.5 5.5M13.5 15.2c.9-.6 1.9-.9 3-.9 2.4 0 4.2 1.7 4.6 4.7"/></svg></span><span class="gn">04</span><b>實戰陪跑引導</b><p>協助你善用社群內的陪跑資源</p></li>
+        <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="5.5" r="2"/><path d="M7.5 18.5H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7.5"/></svg></span><span class="gn">03</span><b>個人化學習路徑</b><p>規劃適合妳的課程觀看順序</p></li>
+        <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="7.5" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 20c.5-3.6 2.7-5.5 5.5-5.5s5 1.9 5.5 5.5M13.5 15.2c.9-.6 1.9-.9 3-.9 2.4 0 4.2 1.7 4.6 4.7"/></svg></span><span class="gn">04</span><b>實戰陪跑引導</b><p>協助妳善用社群內的陪跑資源</p></li>
       </ul>
       <p class="small guide-note">這是蕾菈額外提供的初步學習引導，不是官方課程權益，也不是長期一對一陪跑服務。</p>
 
@@ -1241,65 +941,40 @@ const SITE_CONFIG = {
   </div>
 </section>
 
-<!-- ===================== FAQ ===================== -->
-<section class="section" id="faq">
+<!-- ===================== 06 常見問題 ===================== -->
+<section class="section alt" id="faq">
   <div class="wrap">
     <p class="eyebrow reveal">FAQ</p>
     <h2 class="title reveal">常見問題</h2>
 
     <div class="acc faq reveal">
       <div class="acc-item">
-        <button class="acc-btn" aria-expanded="false"><span class="mn">Q1</span><span class="t">這是蕾菈自己開設的課程嗎？</span><span class="pm"></span></button>
-        <div class="acc-panel"><div><div class="acc-inner"><p>不是，這是我自己正在進修的自媒體課程，我以學員及實際使用者的身分分享學習心得。</p></div></div></div>
+        <button class="acc-btn" aria-expanded="false"><span class="mn">Q1</span><span class="t">完全沒有剪輯經驗也適合嗎？</span><span class="pm"></span></button>
+        <div class="acc-panel"><div><div class="acc-inner"><p>可以先從帳號定位及基礎內容創作開始。課程中也有手機剪輯、電腦剪輯及影片拍攝技巧的教學，並可善用陪跑資源。實際學習成效仍取決於投入與執行情況。</p></div></div></div>
       </div>
       <div class="acc-item">
-        <button class="acc-btn" aria-expanded="false"><span class="mn">Q2</span><span class="t">這是單純的 AI 剪輯課程嗎？</span><span class="pm"></span></button>
-        <div class="acc-panel"><div><div class="acc-inner"><p>不是，這是一套完整的自媒體經營課程。AI 剪輯系統是三大核心資源之一，另外兩項是自媒體經營課程與年度實戰陪跑資源。</p></div></div></div>
+        <button class="acc-btn" aria-expanded="false"><span class="mn">Q2</span><span class="t">已經會剪輯的人適合嗎？</span><span class="pm"></span></button>
+        <div class="acc-panel"><div><div class="acc-inner"><p>這不是單純的剪輯課程。帳號定位、內容策略與營銷內容，能協助妳思考每支影片的目的；AI 剪輯則可以協助處理聽寫、剪毛片等重複性工作。如果妳只需要字幕或基礎剪輯，也可以先比較其他單獨付費的工具。</p></div></div></div>
       </div>
       <div class="acc-item">
-        <button class="acc-btn" aria-expanded="false"><span class="mn">Q3</span><span class="t">零基礎可以加入嗎？</span><span class="pm"></span></button>
-        <div class="acc-panel"><div><div class="acc-inner"><p>可以先從定位及基礎內容創作開始，並善用課程中的陪跑資源。實際學習成效仍取決於投入與執行情況。</p></div></div></div>
+        <button class="acc-btn" aria-expanded="false"><span class="mn">Q3</span><span class="t">AI 剪輯需要另外付費嗎？</span><span class="pm"></span></button>
+        <div class="acc-panel"><div><div class="acc-inner"><p>不需要。目前 AI 智能剪輯工具已包含在年度訂閱方案中，完成年度訂閱即可使用。AI 使用額度以官方最新公告為準。</p></div></div></div>
       </div>
       <div class="acc-item">
-        <button class="acc-btn" aria-expanded="false"><span class="mn">Q4</span><span class="t">AI 剪輯可以完全取代手剪嗎？</span><span class="pm"></span></button>
-        <div class="acc-panel"><div><div class="acc-inner"><p>前期仍需要熟悉操作、訓練 AI 與人工調整。不同影片類型的適用程度也可能不同。</p></div></div></div>
+        <button class="acc-btn" aria-expanded="false"><span class="mn">Q4</span><span class="t">AI 可以完全取代人工剪輯嗎？</span><span class="pm"></span></button>
+        <div class="acc-panel"><div><div class="acc-inner"><p>不能。前期仍需要熟悉操作、訓練 AI 與人工調整，最後也需要自己審片確認。不同影片類型的適用程度也可能不同。</p></div></div></div>
       </div>
       <div class="acc-item">
-        <button class="acc-btn" aria-expanded="false"><span class="mn">Q5</span><span class="t">加入後就能達到相同的變現成果嗎？</span><span class="pm"></span></button>
-        <div class="acc-panel"><div><div class="acc-inner"><p>不能保證。網站展示的是我的個人經營成果，每個人的產業、執行程度、商業模式與市場狀況都不同。</p></div></div></div>
+        <button class="acc-btn" aria-expanded="false"><span class="mn">Q5</span><span class="t">年度訂閱如何付款？</span><span class="pm"></span></button>
+        <div class="acc-panel"><div><div class="acc-inner"><p>採年度訂閱制，一次支付 <span data-price="usd">US$1,199</span>（約新台幣 <span data-price="annual">39,500</span> 元），不是月繳方案；實際台幣金額依刷卡匯率及相關手續費為準。續訂、取消及退款規則，請以官方結帳頁面為準。</p></div></div></div>
       </div>
       <div class="acc-item">
-        <button class="acc-btn" aria-expanded="false"><span class="mn">Q6</span><span class="t">課程是永久買斷嗎？</span><span class="pm"></span></button>
-        <div class="acc-panel"><div><div class="acc-inner"><p>目前介紹的是年訂閱方案，一次支付年度費用。實際使用期限、續訂及取消規則，請以官方結帳頁面為準。</p></div></div></div>
-      </div>
-      <div class="acc-item">
-        <button class="acc-btn" aria-expanded="false"><span class="mn">Q7</span><span class="t">AI 剪輯工具需要另外購買嗎？</span><span class="pm"></span></button>
-        <div class="acc-panel"><div><div class="acc-inner"><p>不需要！目前 AI 智能剪輯系統已包含在年度訂閱方案中。</p><p style="margin-top:.8em">只要完成年度訂閱，即可使用 AI 剪輯工具，同時享有完整自媒體課程、實戰陪跑及社群學習資源，無須另外支付 AI 工具費用。</p></div></div></div>
-      </div>
-      <div class="acc-item">
-        <button class="acc-btn" aria-expanded="false"><span class="mn">Q8</span><span class="t">如果我只想使用 AI 剪輯呢？</span><span class="pm"></span></button>
-        <div class="acc-panel"><div><div class="acc-inner"><p>建議先評估自己的需求。如果只需要字幕或基礎剪輯，也可以比較其他單獨付費的 AI 工具。如果有長期經營自媒體的規劃，再考慮完整學習資源。</p></div></div></div>
-      </div>
-      <div class="acc-item">
-        <button class="acc-btn" aria-expanded="false"><span class="mn">Q9</span><span class="t">頁面上的參考估值是官方原價嗎？</span><span class="pm"></span></button>
-        <div class="acc-panel"><div><div class="acc-inner"><p>不是。那是我依照課程內容與資源整理的暫定參考估值，用來說明資源的組成，並非官方原價或實際獨立售價。實際費用以官方結帳頁面為準。</p></div></div></div>
+        <button class="acc-btn" aria-expanded="false"><span class="mn">Q6</span><span class="t">加入後應該從哪裡開始學習？</span><span class="pm"></span></button>
+        <div class="acc-panel"><div><div class="acc-inner"><p>完成訂閱後，歡迎透過 Instagram 回來找我。我會先了解妳的帳號與經營狀況，協助規劃初步的學習方向與課程觀看順序。這是我額外提供的初步引導，不是長期一對一陪跑服務。</p></div></div></div>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- ===================== 結尾 ===================== -->
-<section class="section alt closing" id="closing">
-  <div class="wrap">
-    <p class="eyebrow reveal">SEE YOU IN THE NEXT CHAPTER</p>
-    <h2 class="title reveal">把自己放在一個，<br>會讓自己持續成長的環境裡。</h2>
-    <div class="prose reveal">
-      <p>我也曾經只有600多位粉絲，也曾經花很多時間創作，卻不知道自己的努力能不能帶來成果。</p>
-      <p>後來我才發現，比起一個人不斷摸索，找到適合自己的方法與學習環境，再一步一步執行，對我來說更重要。</p>
-      <p>如果你也正在尋找下一個突破，期待我們能在成長的路上相遇。</p>
-    </div>
-    <p class="sign reveal">Leila<span>蕾菈</span></p>
-    <div class="reveal">
+    <div class="faq-cta reveal">
       <a class="btn btn-brown" data-link="referral" href="https://www.skool.com/glowstudio888/about?ref=80ffb59f3ed94bba981b9561af2d6fcb" target="_blank" rel="noopener noreferrer">加入學習社群 <span class="arr">↗</span></a>
     </div>
   </div>
@@ -1311,8 +986,8 @@ const SITE_CONFIG = {
   <div class="wrap">
     <a href="#top" class="brand">LEILA'S CREATOR NOTES</a>
     <div class="foot-notes">
-      <p>本頁為蕾菈的個人學習心得與資源推薦，非課程官方網站。</p>
-      <p>課程價格、內容、活動及訂閱權益，以官方最新公告為準。頁面中的參考估值為暫定估值，非官方原價或實際獨立售價。</p>
+      <p>本頁為蕾菈的個人學習心得與資源推薦，非課程官方網站。蕾菈為此課程的學員，並非課程開設者。</p>
+      <p>課程價格、內容、活動及訂閱權益，以官方最新公告為準。</p>
     </div>
     <p class="copy">© <span id="year">2026</span> Leila 蕾菈 · LEILA'S CREATOR NOTES</p>
   </div>
@@ -1340,21 +1015,20 @@ const SITE_CONFIG = {
   const num = n => Math.round(n).toLocaleString('en-US');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- 價格（每月 / 每天自動換算） ---------- */
+  /* ---------- 價格（每月自動換算） ---------- */
   const P = C.pricing;
   const priceMap = {
     monthly: num(P.priceTwdAnnual / 12),
-    daily:   num(P.priceTwdAnnual / 365),
     annual:  num(P.priceTwdAnnual),
-    usd: P.priceUsd, plan: P.plan, term: P.term
+    usd: P.priceUsd, usdNum: P.priceUsd.replace(/^US\$/, ''), plan: P.plan, term: P.term
   };
-  $$('[data-price]').forEach(el => el.textContent = priceMap[el.dataset.price]);
+  $$('[data-price]').forEach(el => { if (priceMap[el.dataset.price] != null) el.textContent = priceMap[el.dataset.price]; });
 
   /* ---------- 成果數據 + 數字動畫 ---------- */
   const fmt = (n, s) => s.prefix + num(n) + s.suffix;
   const statsEl = $('#stats');
   statsEl.innerHTML = C.stats.map((s,i) =>
-    `<div class="stat"><div class="stat-num" data-i="${i}">${esc(fmt(s.value, s))}</div><div class="stat-label">${esc(s.label)}</div></div>`).join('');
+    `<div class="stat"><div class="stat-num" data-i="${i}">${esc(fmt(s.value, s))}</div><div class="stat-label">${esc(s.label)}</div>${s.note ? `<div class="stat-note">${esc(s.note)}</div>` : ''}</div>`).join('');
   function countUp(){
     $$('.stat-num', statsEl).forEach(el => {
       const s = C.stats[+el.dataset.i], final = fmt(s.value, s), dur = 1600, t0 = performance.now();
@@ -1390,6 +1064,7 @@ const SITE_CONFIG = {
     if (!$$('figure:not(.is-hidden)', container).length) container.classList.add('is-hidden');
   }
   fillGroup($('#shots'), C.images.toolScreenshots, 'AI 剪輯實際操作截圖');
+  fillGroup($('#gallery'), C.images.events, '線下活動／同學交流照片', 'ratio-34');
 
   /* ---------- 操作截圖：點擊放大 ---------- */
   const lb = $('#lightbox'), lbImg = $('img', lb);
@@ -1408,37 +1083,24 @@ const SITE_CONFIG = {
     lb.addEventListener('click', e => { if (e.target !== lbImg) lb.close(); });
     lb.addEventListener('close', () => { document.documentElement.style.overflow = ''; lbImg.removeAttribute('src'); });
   }
-  fillGroup($('#gallery'), C.images.events, '線下活動／同學交流照片', 'ratio-34');
 
-  /* ---------- 三大支柱 ---------- */
-  const nt = n => 'NT$' + num(n);
-  const modulesHtml = `
-    <div class="p-extra"><div class="acc"><div class="acc-item">
-      <button class="acc-btn" aria-expanded="false"><span class="t">展開 ${C.modules.length} 個課程模組</span><span class="pm"></span></button>
-      <div class="acc-panel"><div><div class="acc-inner"><div class="mods">
-        ${C.modules.map((m,i) => `<div class="mod"><span>MODULE ${pad2(i+1)}</span><b>${esc(m.title)}</b><ul class="dash">${m.items.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}
-        <p class="small" style="margin:0">課程內容可能持續更新，實際項目以官方最新公告為準。</p>
-      </div></div></div></div>
-    </div></div></div>`;
-  $('#pillars').innerHTML = C.pillars.map(p => `
-    <article class="pillar reveal">
-      <div class="p-top"><span class="p-no">PILLAR ${esc(p.no)}</span><span class="p-q">${esc(p.question)}</span></div>
-      <div class="p-en">${esc(p.en)}</div>
-      <h3>${esc(p.title)}</h3>
-      ${p.desc ? `<p class="p-desc">${esc(p.desc)}</p>` : ''}
-      <ul class="${p.listStyle === 'check' ? 'p-check' : 'p-list'}">${p.includes.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
-      <div class="p-val"><small>${esc(p.valueLabel)}</small><b>${nt(p.value)}</b></div>
-      ${p.showModules ? modulesHtml : ''}
-      ${p.link ? `<a class="p-link" href="${esc(p.link)}">看 AI 系統完整介紹 ↑</a>` : ''}
-    </article>`).join('');
-  $('#plus-list').innerHTML = C.plusItems.map(t => `<li>${esc(t)}</li>`).join('');
+  /* ---------- 學習系統：課程模組／陪跑資源 ---------- */
+  $('#modules-label').textContent = `展開 ${C.modules.length} 個課程模組`;
+  $('#modules').innerHTML = C.modules.map((m,i) =>
+    `<div class="mod"><span>MODULE ${pad2(i+1)}</span><b>${esc(m.title)}</b><ul class="dash">${m.items.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('');
+  $('#exec-list').innerHTML = C.execution.map(t => `<li>${esc(t)}</li>`).join('');
 
-  /* ---------- 價值累積 ---------- */
-  const total = C.pillars.reduce((sum,p) => sum + p.value, 0);
-  $$('[data-price="valueTotal"]').forEach(el => el.textContent = num(total));
-  $('#equation').innerHTML =
-    C.pillars.map((p,i) => `<div class="eq-row"><span class="eq-op">${i ? '＋' : ''}</span><span class="eq-name">${esc(p.stackLabel || p.title)}${p.stackTag ? `<span class="mini-tag">${esc(p.stackTag)}</span>` : ''}</span><span class="eq-val">${nt(p.value)}</span></div>`).join('') +
-    `<div class="eq-row eq-total"><span class="eq-op">＝</span><span class="eq-name">總資源參考估值</span><span class="eq-val">${nt(total)}</span></div>`;
+  /* ---------- 資源參考估值（預設不顯示） ---------- */
+  if (C.showValueEstimates){
+    const nt = n => 'NT$' + num(n);
+    const total = C.pillars.reduce((sum,p) => sum + p.value, 0);
+    const vs = $('#value-stack');
+    vs.innerHTML = `<div class="equation" aria-label="資源參考估值">` +
+      C.pillars.map((p,i) => `<div class="eq-row"><span class="eq-op">${i ? '＋' : ''}</span><span class="eq-name">${esc(p.title)}${p.tag ? `<span class="mini-tag">${esc(p.tag)}</span>` : ''}</span><span class="eq-val">${nt(p.value)}</span></div>`).join('') +
+      `<div class="eq-row eq-total"><span class="eq-op">＝</span><span class="eq-name">總資源參考估值</span><span class="eq-val">${nt(total)}</span></div></div>` +
+      `<p class="small" style="margin:12px 0 0">資源估值為個人參考估值，非官方原價或單項販售價格。</p>`;
+    vs.classList.remove('is-hidden');
+  }
 
   /* ---------- Accordion ---------- */
   let uid = 0;
@@ -1453,31 +1115,6 @@ const SITE_CONFIG = {
       btn.setAttribute('aria-expanded', String(!open));
       item.classList.toggle('open', !open);
     });
-  });
-
-  /* ---------- 需求檢測 ---------- */
-  $('#quiz-options').innerHTML = C.quizOptions.map((o,i) =>
-    `<label class="check"><input type="checkbox" name="need" value="${i}"><span>${esc(o.text)}</span></label>`).join('');
-  const order = ['position','create','client','efficiency','community'];
-  $('#quiz-submit').addEventListener('click', () => {
-    const picked = $$('input[name="need"]:checked').map(x => C.quizOptions[+x.value].type);
-    const hint = $('#quiz-hint');
-    if (!picked.length){ hint.textContent = '請先勾選至少一個你想突破的項目。'; return; }
-    hint.textContent = '';
-    $('#result-list').innerHTML = order.filter(t => picked.includes(t)).map(t => {
-      const r = C.quizResults[t];
-      return `<div class="result"><div class="rt">${esc(r.en)}</div><h3>${esc(r.title)}</h3><p>${esc(r.advice)}</p><p class="rel">${esc(r.related)}</p></div>`;
-    }).join('');
-    const box = $('#quiz-results');
-    box.classList.remove('is-hidden');
-    $('#quiz-reset').classList.remove('is-hidden');
-    box.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'});
-  });
-  $('#quiz-reset').addEventListener('click', () => {
-    $$('input[name="need"]').forEach(x => x.checked = false);
-    $('#quiz-results').classList.add('is-hidden');
-    $('#quiz-reset').classList.add('is-hidden');
-    $('#quiz-hint').textContent = '';
   });
 
   /* ---------- 連結：統一由設定區帶入，外部連結新分頁 ---------- */
